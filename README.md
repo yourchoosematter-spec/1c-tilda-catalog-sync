@@ -17,3 +17,8 @@ In live retail setups where 1C and Tilda were maintained independently, product 
 ## Tech Stack
 - Python 3.12+
 - XML / CommerceML 2.0, CSV, `openpyxl`
+
+## Author & Implementation
+- **Ярослав Карлов** — [YourBizSolution](https://yourbizsolution.ru)
+- Разбор услуги и схемы обмена 1С ↔ Tilda: [sync.yourbizsolution.ru/1c-tilda](https://sync.yourbizsolution.ru/1c-tilda)
+- Связь в Telegram: [@prodyuark](https://t.me/prodyuark) · Email: hello@yourbizsolution.ru
